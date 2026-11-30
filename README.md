@@ -1,6 +1,6 @@
 # OnePlus9-LE2117-Research
 
-Evidence, tools, and investigation notes for OnePlus 9 LE2117 bootloader, EDL, MSM, and GPT behavior.
+Evidence, tools, and investigation notes for OnePlus 9 LE2117 (T-Mobile Variant) bootloader, EDL, MSM, and GPT behavior.
 
 ## Objective
 
