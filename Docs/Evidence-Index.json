@@ -1,6 +1,6 @@
 {
   "prepared_date": "2026-10-27",
-  "evidence_cutoff": "2026-10-29",
+  "evidence_cutoff": "2026-12-04",
   "date_timezone": "America/Denver",
   "scope": "References to retained offline evidence; these source artifacts are not uploaded.",
   "artifacts": [
@@ -192,8 +192,29 @@
       "bytes": 7995,
       "sha256": "fa60b47269daf94725b00993482f12ed886ed499f3df8ee5eef637e872b39eff",
       "included_in_repository": false
+    },
+    {
+      "title": "Saved ABL signed-container verification",
+      "offline_reference": "analysis/windows-20261118/saved-abl-envelope-verification.json",
+      "bytes": 9460,
+      "sha256": "73014c8b991092db23d72f8b5f538b7b39ad8d80053377c8cfa2e45d08aaff30",
+      "included_in_repository": false
+    },
+    {
+      "title": "Published ABL signing-envelope comparison",
+      "repository_reference": "Docs/ABL-Signing-Envelope-Comparison.md",
+      "bytes": 3673,
+      "sha256": "4ea06fd5cc16d235920d071cb050f9adefc1ff988f36fe7dc0f6eeeceeb22ca6",
+      "included_in_repository": true
+    },
+    {
+      "title": "Published VerifiedBootDxe provider and ABL relationship trace",
+      "repository_reference": "Docs/VerifiedBootDxe-Provider-Trace.md",
+      "bytes": 8311,
+      "sha256": "9d904d32e705065551bdbcec7a902cd861cf4a2c05801e5b45477c3424e3ae5e",
+      "included_in_repository": true
     }
   ],
   "last_device_observation": "2026-10-29",
-  "updated_date": "2026-10-29"
+  "updated_date": "2026-12-04"
 }
