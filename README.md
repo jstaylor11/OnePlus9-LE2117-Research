@@ -12,7 +12,7 @@ Research is ongoing. A successful conversion or bootloader unlock has not been d
 
 The latest recorded Android check, on October 29, 2026, showed LE2117 Android 14, slot B, a locked bootloader, verified boot green and completed normal boot. A subsequent read-only acquisition captured eight firmware images totaling 33 MiB. Both ABL copies match their saved references, and the current XBL contains the Device Info provider previously missing from the analysis. Supplemental PARAM and raw Device Info reads match their saved originals; the acquired boot log is unchanged historical evidence.
 
-New offline work includes ten original-crypto/getter cases and five startup-record-loop cases. Earlier studies cover 22 ABL identity/permission cases, eighteen host storage/stage cases and 25 lifecycle cases. These groups overlap questions and have different modeled boundaries; they are not independent end-to-end validations. The narrower guarded identity-override candidate remains under investigation. No flashing or unlock command was issued during the new acquisition. Complete protected-state acceptance, initialization, unlocking, downgrade compatibility and recovery remain unproven.
+New offline work includes a complete ten-entry provider interface map, 44 direct ABL `RWDeviceState` call sites, three `Reset_State` call sites, and a three-image ABL signing-envelope comparison. Earlier studies include ten original-crypto/getter cases, five startup-record-loop cases, 22 ABL identity/permission cases, eighteen host storage/stage cases and 25 lifecycle cases. These groups overlap questions and have different modeled boundaries; they are not independent end-to-end validations. The narrower guarded identity-override candidate remains under investigation. No flashing, unlock command, or device interaction occurred during the November and December static-analysis updates. Complete protected-state acceptance, initialization, unlocking, downgrade compatibility and recovery remain unproven.
 
 - [Findings](Docs/Findings.md): observations, confidence and limitations.
 - [Roadmap](Docs/Roadmap.md): outstanding work and completion criteria.
@@ -20,6 +20,8 @@ New offline work includes ten original-crypto/getter cases and five startup-reco
 - [Storage simulation](Docs/Storage-Simulation.md): transaction order, failure cases and verification limits.
 - [Device Info and PARAM lifecycle](Docs/DeviceInfo-PARAM-Lifecycle.md): stateful continuation, cache divergence, restoration and return-status limits.
 - [Current firmware provider](Docs/Current-Firmware-Provider.md): verified acquisition, provider registration, storage paths and historical-log limits.
+- [VerifiedBootDxe provider trace](Docs/VerifiedBootDxe-Provider-Trace.md): complete interface table, ABL consumers, backend dependencies and exact static limits.
+- [ABL signing-envelope comparison](Docs/ABL-Signing-Envelope-Comparison.md): certificate-chain, segment-hash and signed-container checks for three saved images.
 - [Original crypto and startup checks](Docs/Original-Crypto-and-Startup.md): real MD5/AES execution, startup reconciliation and setter side effects.
 - [Toolchain provenance](Docs/Toolchain-Provenance.md): selected master PARAM module, import verification and capture-source distinctions.
 - [Research Standards](Docs/Research-Standards.md): evidence handling and reporting rules.

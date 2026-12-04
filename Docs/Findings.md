@@ -8,7 +8,9 @@ Evidence cutoff: October 29, 2026, America/Denver. Fresh Android observations an
 
 The provider reaches security-dependent `devinfo` partition and secure `keymaster` service paths; its diagnostics label the latter RPMB. The actual security word and secure-world acceptance were not queried. A current raw partition copy is not assumed equivalent to the protected service. The first acquisition failed after EDL disappeared before client launch; staging before transition corrected the observed sequencing problem.
 
-Supplemental PARAM and raw `devinfo` match saved originals; inspected authorization fields remain zero. The acquired boot log is identical to its September 26 copy. Its reports of both backend paths are historical and do not identify the latest boot's selection. See [Current Firmware Provider](Current-Firmware-Provider.md).
+Supplemental PARAM and raw `devinfo` match saved originals; inspected authorization fields remain zero. The acquired boot log is identical to its September 26 copy. Its reports of both backend paths are historical and do not identify the latest boot's selection.
+
+A completed direct-reference trace maps all ten provider interface entries. The current ABL has 44 direct calls to its `RWDeviceState` wrapper—six reads and 38 writes, every one with length `0xA88`—plus three direct `Reset_State` wrapper calls. No direct call site was found for the other eight entries within the bounded scan. Exact backend dependencies, request identifiers, tail-preservation behavior and the retained allocation false-success path are documented without claiming dynamic-call completeness. See [Current Firmware Provider](Current-Firmware-Provider.md) and [VerifiedBootDxe Provider Trace](VerifiedBootDxe-Provider-Trace.md).
 
 ## Original Crypto and Startup Reconciliation
 
@@ -17,6 +19,12 @@ Supplemental PARAM and raw `devinfo` match saved originals; inspected authorizat
 Matching candidate copies survive that checkpoint; newer valid update counters cause synchronization, and failed primary integrity can restore the older backup. The master setter used in the RAM fixture updates only the primary record, advances its update counter and resets its recovery counter. Those effects require a complete-diff review before a physical experiment. The selected getter also does not check the embedded plaintext digest in the tested path; full initialization may impose additional checks.
 
 See [Original Crypto and Startup Checks](Original-Crypto-and-Startup.md). These results qualify earlier getter-only behavior without demonstrating complete initialization or hardware acceptance.
+
+## ABL Signing Envelopes
+
+**High confidence, approximately 99%, in the saved-byte cryptographic checks; no hardware-acceptance conclusion.** Two saved T-Mobile ABL images and one saved Global Android 11 ABL image each have an internally valid three-certificate chain, matching non-hash load-segment SHA-384 digests, and a valid ECDSA signature over the Qualcomm MBN header, OEM metadata and hash table using SHA-384. All three share the same root-certificate SHA-384 and first interpreted signing-metadata fields.
+
+This establishes signed-container integrity for the saved inputs only. It does not establish fused trust, anti-rollback acceptance, XBL loading policy, runtime compatibility, Android boot success or an unlock result. See [ABL Signing-Envelope Comparison](ABL-Signing-Envelope-Comparison.md).
 
 ## EDL Runtime Selection
 

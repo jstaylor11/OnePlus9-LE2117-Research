@@ -8,6 +8,8 @@ The missing provider-bearing firmware was captured. The current XBL contains `Ve
 
 **High confidence, approximately 99%,** in recorded acquisition results, byte identity and protocol registration. **Moderate confidence, approximately 95%,** in the conditional backend interpretation. These estimates describe evidence strength; they are not probabilities of unlocking.
 
+A completed direct-reference trace now identifies all ten provider interface entries. The current ABL directly calls `RWDeviceState` through a wrapper 44 times—six reads and 38 writes, all with length `0xA88`—and calls `Reset_State` three times. See [VerifiedBootDxe Provider and ABL Relationship Trace](VerifiedBootDxe-Provider-Trace.md) for exact RVAs, dependency GUIDs and bounded scan limits.
+
 The provider's actual secure-world acceptance rules and the backend selected during the latest boot remain unresolved. Finding the implementation does not establish a usable unlock procedure.
 
 ## Device Provenance and Acquired Images
