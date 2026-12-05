@@ -1,0 +1,612 @@
+{
+  "rw_call_count": 44,
+  "calls": [
+    {
+      "call_rva": 81300,
+      "function_start_rva": 81160,
+      "operation": null,
+      "buffer_rva": 529240,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Unable to Read Device Info: %r",
+        "[OP Aging] Failed to get aging flag"
+      ]
+    },
+    {
+      "call_rva": 107288,
+      "function_start_rva": 107168,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [
+        2500
+      ],
+      "strings": [
+        "Unable set the cal_rebootcount value: %r"
+      ]
+    },
+    {
+      "call_rva": 107776,
+      "function_start_rva": 107420,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [
+        13,
+        14,
+        15,
+        144,
+        148,
+        2456,
+        2457,
+        2460,
+        2464,
+        2468,
+        2472,
+        2476,
+        2478,
+        2480,
+        2488,
+        2496,
+        2508,
+        2524,
+        2528,
+        2540,
+        2544,
+        2556,
+        2560,
+        2564
+      ],
+      "strings": [
+        "Unable to Write Device Info: %r",
+        "Unable to Write Device Info: %r"
+      ]
+    },
+    {
+      "call_rva": 107896,
+      "function_start_rva": 107872,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [
+        2520
+      ],
+      "strings": [
+        "Unable to Write Device Info: %r"
+      ]
+    },
+    {
+      "call_rva": 115256,
+      "function_start_rva": 114512,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [
+        2504
+      ],
+      "strings": [
+        "Oneplus unlock: succeed",
+        "Unable set the cal_rebootcount value: %r"
+      ]
+    },
+    {
+      "call_rva": 116408,
+      "function_start_rva": 116288,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [
+        2504
+      ],
+      "strings": [
+        "Unable set the cal_rebootcount value: %r",
+        "Oneplus reset oproot: succeed",
+        "oem oproot",
+        "oem unoproot",
+        "oem get_unlock_code"
+      ]
+    },
+    {
+      "call_rva": 117820,
+      "function_start_rva": 117752,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [
+        2504
+      ],
+      "strings": [
+        "Unable set the cal_rebootcount value: %r"
+      ]
+    },
+    {
+      "call_rva": 119936,
+      "function_start_rva": 119644,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "qeaging data img",
+        "enable force training",
+        "dusable force training"
+      ]
+    },
+    {
+      "call_rva": 120028,
+      "function_start_rva": 119644,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "qeaging data img",
+        "enable force training",
+        "dusable force training"
+      ]
+    },
+    {
+      "call_rva": 120656,
+      "function_start_rva": 120380,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Unable to Write Device Info in CmdOemEnableDmVerity(): %r "
+      ]
+    },
+    {
+      "call_rva": 121360,
+      "function_start_rva": 121188,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Unable to Write Device Info in cmd_oem_enable_devkmsg(): %r ",
+        "Unable to Write Device Info logcat_log_level: %r "
+      ]
+    },
+    {
+      "call_rva": 121596,
+      "function_start_rva": 121188,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Unable to Write Device Info in cmd_oem_enable_devkmsg(): %r ",
+        "Unable to Write Device Info logcat_log_level: %r ",
+        "Unable to Write Device Info logcat_log_level: %r "
+      ]
+    },
+    {
+      "call_rva": 121828,
+      "function_start_rva": 121704,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Unable to Write Device Info logcat_log_level: %r ",
+        "enable_dm_verity: %a"
+      ]
+    },
+    {
+      "call_rva": 124552,
+      "function_start_rva": 124384,
+      "operation": null,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "oem unlock",
+        "Unable to Read Device Info: %r",
+        "Kmemleak detect open",
+        "Kmemleak detect close default"
+      ]
+    },
+    {
+      "call_rva": 124668,
+      "function_start_rva": 124632,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Kmemleak detect open",
+        "Kmemleak detect close default"
+      ]
+    },
+    {
+      "call_rva": 124720,
+      "function_start_rva": 124632,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Kmemleak detect open",
+        "Kmemleak detect close default"
+      ]
+    },
+    {
+      "call_rva": 124772,
+      "function_start_rva": 124632,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Kmemleak detect open",
+        "Kmemleak detect close default"
+      ]
+    },
+    {
+      "call_rva": 124816,
+      "function_start_rva": 124632,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Kmemleak detect open",
+        "Kmemleak detect close default"
+      ]
+    },
+    {
+      "call_rva": 125892,
+      "function_start_rva": 124896,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Dynaminc partition, don't support disbale_dm_verity!",
+        "Dynaminc partition, don't support disbale_dm_verity!"
+      ]
+    },
+    {
+      "call_rva": 126068,
+      "function_start_rva": 124896,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Dynaminc partition, don't support disbale_dm_verity!",
+        "Dynaminc partition, don't support disbale_dm_verity!"
+      ]
+    },
+    {
+      "call_rva": 126112,
+      "function_start_rva": 125944,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Dynaminc partition, don't support disbale_dm_verity!",
+        "Dynaminc partition, don't support disbale_dm_verity!"
+      ]
+    },
+    {
+      "call_rva": 126684,
+      "function_start_rva": 126560,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Unable to Write Device Info init_log_level: %r ",
+        "Unable to Write Device Info selinux_log_level: %r "
+      ]
+    },
+    {
+      "call_rva": 126916,
+      "function_start_rva": 126792,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Unable to Write Device Info selinux_log_level: %r "
+      ]
+    },
+    {
+      "call_rva": 127356,
+      "function_start_rva": 127032,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "cmdname=%s prj_hw_rf_version=%d prj=%d,hw=%d,rf=%d",
+        "Unable to Write Device Info in rj_hw_rf: %r "
+      ]
+    },
+    {
+      "call_rva": 127712,
+      "function_start_rva": 127032,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "cmdname=%s prj_hw_rf_version=%d prj=%d,hw=%d,rf=%d",
+        "Unable to Write Device Info in rj_hw_rf: %r ",
+        "Unable to Write Device Info in rj_hw_rf: %r "
+      ]
+    },
+    {
+      "call_rva": 127900,
+      "function_start_rva": 127032,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "cmdname=%s prj_hw_rf_version=%d prj=%d,hw=%d,rf=%d",
+        "Unable to Write Device Info in rj_hw_rf: %r ",
+        "Unable to Write Device Info in rj_hw_rf: %r ",
+        "cmdname=%s pmic_warm_reset=%d "
+      ]
+    },
+    {
+      "call_rva": 128184,
+      "function_start_rva": 127032,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "cmdname=%s prj_hw_rf_version=%d prj=%d,hw=%d,rf=%d",
+        "Unable to Write Device Info in rj_hw_rf: %r ",
+        "Unable to Write Device Info in rj_hw_rf: %r ",
+        "cmdname=%s pmic_warm_reset=%d ",
+        "Unable to pmic_warm_reset: %r "
+      ]
+    },
+    {
+      "call_rva": 129396,
+      "function_start_rva": 129352,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": []
+    },
+    {
+      "call_rva": 129448,
+      "function_start_rva": 129352,
+      "operation": 1,
+      "buffer_rva": 533832,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": []
+    },
+    {
+      "call_rva": 237260,
+      "function_start_rva": 237212,
+      "operation": null,
+      "buffer_rva": null,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Unable to Read Device Info: %r",
+        "Failed to allocate zero pool for device info.",
+        "Failed to update the unlock status: %r",
+        "Failed to RecordFastbootUnlock: %r"
+      ]
+    },
+    {
+      "call_rva": 262588,
+      "function_start_rva": 262472,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [
+        15
+      ],
+      "strings": [
+        "DisplayCmdLine, too large!",
+        "Unable to store display cmdline: %r"
+      ]
+    },
+    {
+      "call_rva": 262848,
+      "function_start_rva": 262688,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "DisplayCmdLine, too large!",
+        "Unable to store display cmdline: %r",
+        "Unable to read display cmdline: %r"
+      ]
+    },
+    {
+      "call_rva": 262968,
+      "function_start_rva": 262928,
+      "operation": null,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Unable to read display cmdline: %r"
+      ]
+    },
+    {
+      "call_rva": 263116,
+      "function_start_rva": 263068,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [
+        144
+      ],
+      "strings": [
+        "Unable set the unlock value: %r"
+      ]
+    },
+    {
+      "call_rva": 263328,
+      "function_start_rva": 263188,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [
+        13
+      ],
+      "strings": [
+        "Unable set the unlock value: %r",
+        "Unable set the unlock critical value: %r",
+        "Unable set the unlock critical value: %r"
+      ]
+    },
+    {
+      "call_rva": 263412,
+      "function_start_rva": 263188,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [
+        13,
+        14
+      ],
+      "strings": [
+        "Unable set the unlock value: %r",
+        "Unable set the unlock critical value: %r",
+        "Unable set the unlock critical value: %r"
+      ]
+    },
+    {
+      "call_rva": 263520,
+      "function_start_rva": 263188,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [
+        13,
+        14
+      ],
+      "strings": [
+        "Unable set the unlock value: %r",
+        "Unable set the unlock critical value: %r",
+        "Unable set the unlock critical value: %r",
+        "Unable set the unlock value: %r"
+      ]
+    },
+    {
+      "call_rva": 263760,
+      "function_start_rva": 263188,
+      "operation": 1,
+      "buffer_rva": null,
+      "length": 2696,
+      "modified_offsets": [
+        13,
+        14
+      ],
+      "strings": [
+        "Unable set the unlock value: %r",
+        "Unable set the unlock critical value: %r",
+        "Unable set the unlock critical value: %r",
+        "Unable set the unlock value: %r"
+      ]
+    },
+    {
+      "call_rva": 264272,
+      "function_start_rva": 263912,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Unable to Write Device Info: %r",
+        "Unable to Read Device Info: %r"
+      ]
+    },
+    {
+      "call_rva": 264516,
+      "function_start_rva": 264348,
+      "operation": null,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Unable to Read Device Info: %r",
+        "Device Magic does not match",
+        "ReadRollbackIndex Loc out of range, index: %d, array len: %d",
+        "ReadRollbackIndex DeviceInfo not initalized "
+      ]
+    },
+    {
+      "call_rva": 265080,
+      "function_start_rva": 264896,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "WriteRollbackIndex Loc out of range, index: %d, array len: %d",
+        "WriteRollbackIndex DeviceInfo not initalized ",
+        "Unable to Write Device Info: %r",
+        "StoreUserKey, UserKeySize too large!",
+        "StoreUserKey DeviceInfo not initalized "
+      ]
+    },
+    {
+      "call_rva": 265372,
+      "function_start_rva": 265168,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [
+        148
+      ],
+      "strings": [
+        "StoreUserKey, UserKeySize too large!",
+        "StoreUserKey DeviceInfo not initalized ",
+        "Unable to Write Device Info: %r",
+        "Unable to Write Device Info: %r",
+        "EraseUserKey DeviceInfo not initalized "
+      ]
+    },
+    {
+      "call_rva": 265516,
+      "function_start_rva": 265448,
+      "operation": 1,
+      "buffer_rva": 628704,
+      "length": 2696,
+      "modified_offsets": [
+        148
+      ],
+      "strings": [
+        "Unable to Write Device Info: %r",
+        "EraseUserKey DeviceInfo not initalized ",
+        "GetUserKey DeviceInfo not initalized "
+      ]
+    },
+    {
+      "call_rva": 277372,
+      "function_start_rva": 277264,
+      "operation": null,
+      "buffer_rva": null,
+      "length": 2696,
+      "modified_offsets": [],
+      "strings": [
+        "Unable to Read Device Info: %r",
+        "ENABLE_UART:TRUE",
+        " printk.disable_uart=0 ftm_seri_latestop"
+      ]
+    }
+  ],
+  "reset_calls": [
+    6072,
+    142600,
+    263464
+  ]
+}

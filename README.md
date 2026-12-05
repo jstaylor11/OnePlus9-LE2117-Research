@@ -16,6 +16,8 @@ New offline work includes a complete ten-entry provider interface map, 44 direct
 
 - [Findings](Docs/Findings.md): observations, confidence and limitations.
 - [Roadmap](Docs/Roadmap.md): outstanding work and completion criteria.
+- [Caller-mapping checkpoint](Docs/ABL-Caller-Mapping-Checkpoint.md): preliminary inventory and prototype limitations.
+- [Windows continuation](Docs/Windows-Continuation.md): evidence reconciliation and resume instructions.
 - [Unlock-gate study](Docs/Unlock-Gate-Study.md): narrower candidate and its unresolved dependencies.
 - [Storage simulation](Docs/Storage-Simulation.md): transaction order, failure cases and verification limits.
 - [Device Info and PARAM lifecycle](Docs/DeviceInfo-PARAM-Lifecycle.md): stateful continuation, cache divergence, restoration and return-status limits.
@@ -27,7 +29,7 @@ New offline work includes a complete ten-entry provider interface map, 44 direct
 - [Research Standards](Docs/Research-Standards.md): evidence handling and reporting rules.
 - [Evidence Index](Docs/Evidence-Index.json): hashes and references to the underlying offline records.
 
-This repository starts with reviewed documentation and an issue tracker. Raw device backups, authentication material, memory captures and vendor firmware remain outside Git. Analysis scripts require a portability and disclosure review before being added here.
+This repository starts with reviewed documentation and an issue tracker. Raw device backups, authentication material, memory captures and vendor firmware remain outside Git. The first offline caller-mapping prototype is preserved in Tools/Caller-Mapping with its dependencies and limitations. Other analysis scripts still require portability and disclosure review.
 
 ## Scope of the Results
 
